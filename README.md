@@ -1,6 +1,6 @@
 # AI Usage Widget · releases
 
-Official Windows release artifacts and update metadata for [AI Usage Widget](https://github.com/NicaRaduOctavian/ai-usage-widget).
+Official Windows and Linux release artifacts and update metadata for [AI Usage Widget](https://github.com/NicaRaduOctavian/ai-usage-widget).
 
 AI Usage Widget is a small, always-on-top desktop companion that shows your local Claude Code and Codex CLI usage windows in one place. This repository exists only to distribute signed builds; it is not the application source repository.
 
@@ -11,6 +11,7 @@ Download the latest installer from [Releases](https://github.com/NicaRaduOctavia
 Each release includes:
 
 - a Windows x64 installer (`.exe`)
+- a Linux x64 AppImage (`.AppImage`)
 - the updater manifest used by installed copies
 - release notes describing the changes in that version
 
